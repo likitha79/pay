@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Offline Tokenized Wallet",
+  "description": "A secure, offline-first payment system using cryptographically signed QR tokens for device-to-device transfers without internet.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
